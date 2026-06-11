@@ -1,0 +1,243 @@
+```html
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FutureFlow</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#050816,#0f172a,#1e1b4b);
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 10%;
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+background:rgba(0,0,0,0.2);
+z-index:100;
+}
+
+.logo{
+font-size:2rem;
+font-weight:bold;
+color:#00e5ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00e5ff;
+}
+
+/* Hero */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+background:linear-gradient(to right,#00e5ff,#a855f7);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+font-size:1.2rem;
+max-width:700px;
+color:#cbd5e1;
+}
+
+.hero button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:30px;
+background:#00e5ff;
+font-size:1rem;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+.hero button:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #00e5ff;
+}
+
+/* Dashboard */
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+margin-top:50px;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+padding:40px 10%;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:20px;
+padding:30px;
+transition:0.4s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(0,229,255,0.4);
+}
+
+.card h2{
+margin-bottom:15px;
+color:#00e5ff;
+}
+
+.card p{
+line-height:1.6;
+color:#d1d5db;
+}
+
+/* Footer */
+
+footer{
+margin-top:80px;
+padding:20px;
+text-align:center;
+font-size:0.8rem;
+color:#94a3b8;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">FutureFlow</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Zukunftsbriefe</a></li>
+<li><a href="#">Entscheidungen</a></li>
+<li><a href="#">Alltagskosten</a></li>
+<li><a href="#">Digital Twin</a></li>
+<li><a href="#">Reisefinder</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<h1>FutureFlow</h1>
+
+<p>
+Entdecke, plane und gestalte deine Zukunft.
+Eine intelligente Plattform für Entscheidungen,
+Gewohnheiten, Ziele, Reisen und deine persönliche Entwicklung.
+</p>
+
+<button>Jetzt starten</button>
+
+</section>
+
+<h2 class="section-title">Deine Zukunftswerkzeuge</h2>
+
+<section class="cards">
+
+<div class="card">
+<h2>📬 Zukunftsbriefe</h2>
+<p>
+Schreibe Nachrichten an dein zukünftiges Ich
+und öffne sie erst in einem Jahr, fünf Jahren
+oder sogar in zehn Jahren.
+</p>
+</div>
+
+<div class="card">
+<h2>🧭 Entscheidungsnavigator</h2>
+<p>
+Vergleiche wichtige Entscheidungen
+und finde durch ein intelligentes Bewertungssystem
+den besten Weg für deine Zukunft.
+</p>
+</div>
+
+<div class="card">
+<h2>💰 Alltagskosten-Rechner</h2>
+<p>
+Berechne, wie viel kleine tägliche Ausgaben
+über Monate oder Jahre wirklich kosten.
+</p>
+</div>
+
+<div class="card">
+<h2>🤖 Digital Twin</h2>
+<p>
+Erstelle deinen digitalen Zwilling
+und analysiere Schlaf, Sport,
+Lernen und Gewohnheiten.
+</p>
+</div>
+
+<div class="card">
+<h2>✈️ Reisefinder</h2>
+<p>
+Wähle eine Stimmung statt eines Landes
+und finde einzigartige Reiseziele,
+die perfekt zu deinen Wünschen passen.
+</p>
+</div>
+
+</section>
+
+<footer>
+Projekt von Lynn | Klasse 10c
+</footer>
+
+</body>
+</html>
+```
